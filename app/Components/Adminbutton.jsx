@@ -1,12 +1,14 @@
 "use client";
-import {  useState } from "react";
+import { useRouter } from "next/navigation";
 
 export const Adminbutton = () => {
-    const [ismodalopen, setIsmodalopen] = useState(false);
+  const router = useRouter();
+   
   return (
     <div className="flex items-center justify-center h-screen">
       <div className="relative group">
         <button
+        onClick={() => router.push('/AdminLogin')}
           className="relative inline-block p-px font-semibold leading-6 text-white bg-gray-800 shadow-2xl cursor-pointer rounded-xl shadow-zinc-900 transition-transform duration-300 ease-in-out hover:scale-105 active:scale-95"
         >
           <span

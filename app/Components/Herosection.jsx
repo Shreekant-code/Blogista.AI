@@ -9,7 +9,7 @@ export const Herosection = () => {
   return (
     <main className="h-screen relative flex flex-col justify-center items-center px-4 overflow-hidden">
 
-      {/* Lottie Background Left */}
+     
       <div className="
         absolute top-10 left-5
         w-40 h-40 md:w-56 md:h-56 lg:w-72 lg:h-72
@@ -22,7 +22,7 @@ export const Herosection = () => {
         />
       </div>
 
-      {/* Lottie Background Right */}
+   
       <div className="
         absolute top-10 right-5
         w-40 h-40 md:w-56 md:h-56 lg:w-72 lg:h-72
@@ -106,7 +106,7 @@ export const Herosection = () => {
         designed to think, learn, and create alongside you.
       </motion.p>
 
-      {/* Search Bar */}
+   
       <motion.div
         initial={{ opacity: 0, y: 15 }}
         animate={{ opacity: 1, y: 0 }}
